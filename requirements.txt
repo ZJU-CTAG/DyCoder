@@ -1,0 +1,11 @@
+transformers
+anthropic
+openai
+pre-commit
+datasets
+tiktoken
+libcst
+llama-index
+llama-index-embeddings-openai-like
+rank-bm25
+llama-index-retrievers-bm25
